@@ -43,8 +43,6 @@ stages:
   jobs:
   - job: push
     displayName: push
-    pool:
-      vmImage: $(vmImageName)
     steps:
     - task: Docker@2
       displayName: Build
