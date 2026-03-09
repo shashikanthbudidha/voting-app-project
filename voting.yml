@@ -48,5 +48,5 @@ stages:
           containerRegistry: '8374azuredevop'
           repository: '''$(imageRepository)'''
           command: 'push'
-              
-        
+          tags: '$(tag)' 
+          
