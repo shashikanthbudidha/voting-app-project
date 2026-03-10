@@ -15,7 +15,7 @@ spec:
         app: vote
     spec:
       containers:
-      - image: 8374azuredevop.azurecr.io/azuredevopsvote
+      - image: 8374azuredevop/azuredevopsvote:30
         name: vote
         ports:
         - containerPort: 80
