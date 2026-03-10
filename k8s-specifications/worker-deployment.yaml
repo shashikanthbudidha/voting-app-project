@@ -17,3 +17,5 @@ spec:
       containers:
       - image: 8374azuredevop.azurecr.io/azureworker
         name: worker
+      imagePullSecrets:
+        - name: arcsecrete
