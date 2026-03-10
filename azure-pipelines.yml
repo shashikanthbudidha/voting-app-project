@@ -48,6 +48,6 @@ stages:
       inputs:
         containerRegistry: '$(dockerRegistryServiceConnection)'
         repository: '$(imageRepository)'
-        command: 'build'
+        command: 'push'
         Dockerfile: '**/Dockerfile'
         tags: '$(tag)'
