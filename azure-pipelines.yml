@@ -60,5 +60,5 @@ stages:
     steps:
     - task: ShellScript@2
       inputs:
-        scriptPath: '/scripts/updatek8smanifest.sh'
+        scriptPath: 'scripts/updatek8smanifest.sh'
         args: 'worker $(imageRepository) $(tag)'
