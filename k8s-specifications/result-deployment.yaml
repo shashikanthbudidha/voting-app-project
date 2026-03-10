@@ -15,7 +15,7 @@ spec:
         app: result
     spec:
       containers:
-      - image: <ACR-REGISTRY-NAME>/azuredevops:22
+      - image: 8374azuredevop/azuredevops:23
         name: result
         ports:
         - containerPort: 80
