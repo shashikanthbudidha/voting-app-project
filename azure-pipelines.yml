@@ -13,7 +13,7 @@ resources:
 variables:
   # Container registry service connection established during pipeline creation
   dockerRegistryServiceConnection: 'a95c9b16-05c5-45df-9cad-07bcfe316154'
-  imageRepository: 'worker'
+  imageRepository: 'azureworker'
   containerRegistry: '8374azuredevop.azurecr.io'
   dockerfilePath: '$(Build.SourcesDirectory)/worker/Dockerfile'
   tag: '$(Build.BuildId)'
